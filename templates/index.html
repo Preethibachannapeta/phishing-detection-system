@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>PhishShield Detector</title>
+</head>
+<body>
+
+    <div class="scanner-container">
+        <h1>PhishShield Detector</h1>
+        <p>Analyze URLs for structural red flags.</p>
+        
+        <div class="input-group">
+            <input type="text" id="urlInput" placeholder="Enter URL to scan...">
+            <button onclick="performScan()">Scan URL</button>
+        </div>
+
+<div id="resultArea" class="result-box hidden">            <hr>
+            <h2 id="verdictText"></h2>
+            <div class="details">
+                <p><strong>Flags Detected:</strong></p>
+                <ul id="flagList"></ul>
+            </div>
+        </div>
+        <div id="historySection" class="history-container">
+    <h3>Recent Scans</h3>
+    <ul id="historyList">
+        </ul>
+        
+    <button onclick="clearHistory()" class="clear-btn">Clear History</button>
+</div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

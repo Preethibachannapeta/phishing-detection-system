@@ -1,0 +1,124 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.scanner-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 400px;
+}
+
+input[type="text"] {
+    width: 80%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover { background-color: #0056b3; }
+
+/* Dynamic Result Colors */
+.red { color: #d9534f; font-weight: bold; }
+.orange { color: #f0ad4e; font-weight: bold; }
+.green { color: #5cb85c; font-weight: bold; }
+
+.hidden { display: none; }
+/* Add this to your style.css */
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+.scanning {
+    animation: pulse 1.5s infinite;
+    color: #007bff;
+}
+
+.result-box {
+    transition: all 0.3s ease-in-out;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+.history-container {
+    margin-top: 30px;
+    text-align: left;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+#historyList {
+    list-style: none;
+    padding: 0;
+}
+
+#historyList li {
+    background: #fff;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.history-url {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.clear-btn {
+    background-color: #6c757d;
+    font-size: 0.8rem;
+    margin-top: 10px;
+}
+.result-box {
+    transition: all 0.3s ease-in-out;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+button.clear-btn {
+    background-color: #6c757d;
+    color: white;
+    font-size: 0.8rem;
+    margin-top: 10px;
+    width: auto; /* Prevents it from accidentally stretching stretching */
+}
+button.clear-btn:hover {
+    background-color: #5a6268;
+}
+#flagList {
+    list-style: none; /* Removes the default black dot */
+    padding: 0;
+    margin: 10px 0;
+}
+
+#flagList li {
+    padding: 6px 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
